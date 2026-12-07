@@ -25,5 +25,6 @@ plugins:
 overrides:
   - files: ["*.nix"]
     options:
+      parser: nix
       tabWidth: 4
 ```

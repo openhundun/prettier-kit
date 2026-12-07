@@ -25,6 +25,7 @@ plugins:
 overrides:
   - files: ["*.py", "*.pyi"]
     options:
+      parser: ruff
       ruff.toml: |
         indent-width = 4
         line-length  = 88

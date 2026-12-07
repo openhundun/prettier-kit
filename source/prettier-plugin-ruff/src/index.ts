@@ -230,13 +230,13 @@ const languages = [
         extensions: [".py", ".pyi"],
         linguistLanguageId: 303,
         name: "Python",
-        parsers: ["ruff-python"],
+        parsers: ["ruff"],
         vscodeLanguageId: "python",
     },
 ];
 
 const parsers = {
-    "ruff-python": ruffParser,
+    ruff: ruffParser,
 };
 
 const printers: { [astFormat: string]: Printer<RuffAstNode> } = {

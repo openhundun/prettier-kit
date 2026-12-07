@@ -25,6 +25,7 @@ plugins:
 overrides:
   - files: ["*.cjs", "*.cts", "*.js", "*.jsx", "*.mjs", "*.mts", "*.ts", "*.tsx"]
     options:
+      parser: biome
       biome.json: |
         {
           "assist": {
